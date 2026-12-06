@@ -279,25 +279,123 @@
         margin: 10px 0 20px;
       }
       
-      .boo-table{
+      .boo-grid {
         width: 79%;
         margin: 0 auto;
-        table-layout: fixed;
-        border-collapse: seperate;
-        border-spacing: 0;
+        display: grid;
+        grid-template-columns: 33.33% 33.33% 33.33%;
       }
       
-      .boo-table td {
-        
+      .boo-item{
+        padding: 0 7.5% 18px;
       }
       
+      .boo-card {
+        border: 1px solid #747474;
+        background-color: #ffffff;
+        text-align: center;
+        padding: 10px;
+      }
+      
+      .boo-card img {
+        width: 100%;
+        display: block;
+      }
+      
+      .boo-card p {
+        font-family: Arial, sans-serif;
+        font-size: 14px;
+        margin: 8px 0 0;
+      }
+      
+      /* CONTACT ME */
+      .contact-content {
+        padding: 45px 30px 25px;
+      }
+      
+      .contact-description {
+        text-align: center;
+        font-size: 34px;
+        margin: 30px 0;
+      }
+      
+      .characters {
+        text-align: center;
+        margin: 20px 0 60px;
+      }
+      
+      .contact-link {
+        display: grid;
+        grid-template-columns: 6% 89% 5%;
+        background-color: #ffffff;
+        border: 2px solid #747474;
+        padding: 14px 18px;
+        margin-bottom: 28px;
+        font-size: 22px;
+        line-height: 30px;
+        box-shadow: 2px 3px 3px #aaaaaa;
+      }
+      
+      /* Asked AI (ChatGPT) to help me make the shadow for the boxes. 
+      Prompt: 링크 버튼들 밑에 그림자 만들고 싶은데 어떤 코드를 써야돼? (Translation: I want to add a shadow below the link buttons; what code should I use?) */
+      
+      .contact-icon {
+        text-align: left;
+      }
+      
+      .contact-icon img {
+       width: 30px;
+        display: block;
+      }
+      
+      .contact-arrow {
+        text-align: right;
+        font-size: 22px;
+      }
+      
+      nav a:hover,
+      .blog-button:hover, .contact-link:hover {
+        box-shadow: none;
+      }
+      
+      /* Asked AI (ChatGPT) to help me remove the shadows when the cursor is on top of the buttons/after clicking the button. 
+      Prompt: 커서가 버튼 위에 있거나 버튼을 눌렀을 때 박스 밑 그림자 없애려면 어떻게 해야돼? (Translation: How can I remove the shadow beneath the box when the cursor is over the button or when the button is pressed?) */
       
     </style>
 
   </head>
 
   <body>
+    
+    <!--ABOUT ME-->
+    <div id="about" class="page">
+      <div class="window">
+        <nav>
+        <ul>
+          <li><span class="browser-icon">☆</span></li>
+          <li><a class="nav-about current" href="#about">About Me</a></li>
+          <li><a class="nav-blog" href="#diary">Blog</a></li>
+          <li><span class="browser-address">about.jooyeonyoo.com</span></li>
+          <li><a class="nav-boo" href="#yooboo">Boo!</a></li>
+          <li><a class="nav-contact" href="#contact">Contact</a></li>
+          <li><span class="browser-icon">♡</span></li>
+          </ul>
+        </nav>
+        <div class="window-content about-content">
+          <h1 class="section-title"><img src="images/about-title.png" width="310" height="65" alt="About Me"></h1>
+          <div class="about-grid">
+            <div class="about-photo">
+              <img src="images/profile.jpg" width="340" height="450" alt="Mirror selfie of Jooyeon in DisneyLand wearing Daisy Duck hat">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+            
 
+        
+        
+        
   </body>
 
 </html>
